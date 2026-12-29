@@ -20,7 +20,7 @@ export default function Footer() {
         </div>
 
         <div className="flex items-center gap-2 text-slate-400">
-          <span>Designed & Built with 3D WebGL, React & Tailwind</span>
+          <span></span>
         </div>
 
         <button
